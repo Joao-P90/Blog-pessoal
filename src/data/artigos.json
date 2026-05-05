@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "titulo": "Aprendendo Next.js 15",
+    "autor": "João Paulo",
+    "data": "2026-01-10",
+    "conteudo": "Next.js 15 trouxe melhorias incríveis no App Router...",
+    "descricao": "Aprenda Next.js 15 do zero"
+  },
+  {
+    "id": 2,
+    "titulo": "O que é SEO?",
+    "autor": "João Paulo",
+    "data": "2026-02-15",
+    "conteudo": "SEO é essencial para rankear no Google...",
+    "descricao": "Entenda o básico de SEO"
+  }
+]
